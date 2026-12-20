@@ -4,7 +4,7 @@ ChainPulse is a free, browser-based Solana research terminal. It helps traders i
 
 ## Public website
 
-https://demonfuel14-prog.github.io/MemeRadar/
+The ChainPulse website is published through GitHub Pages from this repository.
 
 ## Included tools
 
